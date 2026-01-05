@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+    themes: black, light, dark;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
